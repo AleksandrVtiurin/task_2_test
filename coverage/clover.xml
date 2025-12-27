@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<coverage generated="1766832662441" clover="3.2.0">
+  <project timestamp="1766832662441" name="All files">
+    <metrics statements="12" coveredstatements="12" conditionals="12" coveredconditionals="12" methods="3" coveredmethods="3" elements="27" coveredelements="27" complexity="0" loc="12" ncloc="12" packages="1" files="1" classes="1"/>
+    <file name="sortHeroes.js" path="C:\Users\vsani\OneDrive\Рабочий стол\Нетололгия практика\Веб разработчик\npm\task_2_test\src\sortHeroes.js">
+      <metrics statements="12" coveredstatements="12" conditionals="12" coveredconditionals="12" methods="3" coveredmethods="3"/>
+      <line num="8" count="18" type="cond" truecount="2" falsecount="0"/>
+      <line num="9" count="5" type="stmt"/>
+      <line num="13" count="13" type="cond" truecount="2" falsecount="0"/>
+      <line num="14" count="1" type="stmt"/>
+      <line num="18" count="12" type="stmt"/>
+      <line num="19" count="23" type="cond" truecount="4" falsecount="0"/>
+      <line num="20" count="2" type="stmt"/>
+      <line num="22" count="21" type="cond" truecount="2" falsecount="0"/>
+      <line num="23" count="1" type="stmt"/>
+      <line num="25" count="20" type="cond" truecount="2" falsecount="0"/>
+      <line num="26" count="2" type="stmt"/>
+      <line num="31" count="15" type="stmt"/>
+    </file>
+  </project>
+</coverage>
